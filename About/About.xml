@@ -1,0 +1,18 @@
+<?xml versin="1.0" encoding="utf-8"?> 
+
+<ModMetaData>
+<name>Nuke</name>   
+
+<author>Ionzarsichon</author>
+
+<packageld>Ionzarsichon.Nuke</packageld>
+
+<supportedVersions>
+<li>1.7</li>
+<supportedVersions/>
+
+<description>
+//intento de hacer un mod de energia nuclear y todo lo relacionado con sV//
+</description>
+</ModMetaData>
+
